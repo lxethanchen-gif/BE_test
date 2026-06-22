@@ -10,8 +10,8 @@ const fastify = require("fastify")({
 const start = async () => {
   try {
     await fastify.register(require("@fastify/cors"), {
-      origin: "true", // Vue 預設 port
-      methods: ['GET', 'POST', 'PUT', 'DELETE'],
+      origin: "*",
+      methods: ["GET", "POST", "PUT", "DELETE"],
     });
     await fastify.register(require("./src/plugins/swagger"));
     // await fastify.register(require('./src/database/firebase'));
