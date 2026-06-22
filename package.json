@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@fastify/swagger": "^9.7.0",
+    "@fastify/swagger-ui": "^6.0.0",
+    "dotenv": "^16.6.1",
+    "fastify": "^5.8.5",
+    "fastify-plugin": "^6.0.0",
+    "mongodb": "^7.3.0",
+    "mongoose": "^9.7.1"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  }
+}
