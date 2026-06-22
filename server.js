@@ -10,7 +10,7 @@ const fastify = require("fastify")({
 const start = async () => {
   try {
     await fastify.register(require("@fastify/cors"), {
-      origin: "http://localhost:5173", // Vue 預設 port
+      origin: "true", // Vue 預設 port
       methods: ['GET', 'POST', 'PUT', 'DELETE'],
     });
     await fastify.register(require("./src/plugins/swagger"));
